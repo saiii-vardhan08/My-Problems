@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1991-find-the-middle-index-in-array](https://github.com/saiii-vardhan08/My-Problems/tree/master/1991-find-the-middle-index-in-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/saiii-vardhan08/My-Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/saiii-vardhan08/My-Problems/tree/master/2799-count-complete-subarrays-in-an-array) |
+| [3809-best-reachable-tower](https://github.com/saiii-vardhan08/My-Problems/tree/master/3809-best-reachable-tower) |
 | [3818-minimum-prefix-removal-to-make-array-strictly-increasing](https://github.com/saiii-vardhan08/My-Problems/tree/master/3818-minimum-prefix-removal-to-make-array-strictly-increasing) |
 | [3819-rotate-non-negative-elements](https://github.com/saiii-vardhan08/My-Problems/tree/master/3819-rotate-non-negative-elements) |
 ## Hash Table
